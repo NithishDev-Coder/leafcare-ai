@@ -1,0 +1,16 @@
+# AI usage and disclosure
+
+- The interface uses TensorFlow.js MobileNetV2 and a legacy browser-side classification head. Its generated calibration samples are synthetic and are not admissible as evidence of real-world performance.
+- The dedicated research workflow in `ml/real_leaf_pipeline.py` ingests only local `data/real/` photos and optional user-supplied `data/public/` photos with recorded source and license metadata. It builds the manifest, cleaning log, plant-level splits, metrics, and error examples from those files.
+- The three task labels are Healthy, Visible Stress, and Disease Mark. Labels describe visible categories only. No output establishes a pathogen, nutrient deficiency, cause, or diagnosis.
+- Photo selection and browser inference are local. Bulk import writes selected files to `data/real/`. There is no image cloud upload endpoint in this workflow.
+- Do not report synthetic examples, unit-test fixtures, preview assets, or app sample images as model results. The generated `src/server/datasetBuilder.ts` dataset uses the license string `synthetic, self-generated` and `source: synthetic_demo`, and training/evaluation filters it out.
+- No internet image search, download, or scraping is performed by these scripts. `--imagenet-weights` selects the bundled ImageNet-pretrained MobileNetV2 graph in `public/models/mobilenet_v2/`; no model weights or leaf images are downloaded.
+- The current workspace contains 30 copied/renamed owner photos in `data/real/`. They are test-only for synthetic-trained evaluation, which uses 60 generated synthetic training samples. The same pipeline separately runs exploratory five-fold leave-species-out cross-validation on the real photos; no held-out fold or synthetic-trained test photo is used for tuning.
+- The synthetic-trained classical baseline predicts `Disease Mark` for all 30 real photos: 0.5000 accuracy is exactly the majority-class constant-guesser accuracy for the balanced 15/15 labels, not a working classifier. Its test-only macro-F1 is 0.3333, ECE 0.3399, and abstention rate 0.0333. The synthetic-trained MobileNetV2 model scores 0.4000 on that test set (macro-F1 0.2769, ECE 0.5951, abstention 0.0333).
+- In the separate real-data CV, the classical baseline mean accuracy/macro-F1 are 0.4333/0.3805; MobileNetV2 embeddings are 0.9667/0.9657. This is exploratory evidence only: 30 images, 2 classes, 15 species.
+- The perturbation experiment applies a warm cast, 0.65 brightness multiplier, and horizontal 9-pixel motion blur to in-memory copies of held-out images. It is labelled “synthetic perturbation of real photos, not a real second device”; no device or lighting shift is claimed.
+- Metadata records capture device `[my phone model]` and lighting `mixed` for all real photos as unverified placeholders. No device comparison or lighting-shift claim is made.
+- AT-01 passes. AT-02 passes as a deterministic quality/abstention fixture. AT-03 is PARTIAL: synthetic perturbation results exist, but there is no real second-device evidence.
+- The requested root `SRS.pdf` is missing. T1–T7 evidence associations in `reports/compliance_audit.md` do not assert or reconstruct the unavailable original test criteria.
+- The model is a coursework prototype, not an agricultural decision-support product. Check uncertain cases with a qualified plant-health professional.

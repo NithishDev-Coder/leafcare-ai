@@ -1,0 +1,171 @@
+{
+  "generated_at_utc": "2026-12-08T12:16:27.417734+00:00",
+  "dataset_images": 30,
+  "statuses": {
+    "AT-01": "PASS",
+    "AT-02": "PASS",
+    "AT-03": "PARTIAL"
+  },
+  "AT-01": {
+    "train_images": 12,
+    "test_images": 4,
+    "train_plants": 6,
+    "test_plants": 2,
+    "leaked_plant_ids": []
+  },
+  "AT-02": {
+    "fixture": "deterministic dim/cluttered unit image; not evaluation data",
+    "brightness": 23.12069320678711,
+    "laplacian_blur": 492.6988830566406,
+    "confidence_returned": 0.8,
+    "abstained": true,
+    "reason": "dim"
+  },
+  "AT-03": {
+    "label": "synthetic perturbation of real photos, not a real second device",
+    "device_comparison": "NOT RUN: only one user-specified placeholder device label is present",
+    "perturbations": {
+      "warm_colour_cast": {
+        "classical_baseline": {
+          "before": {
+            "accuracy": 0.4333333333333333,
+            "macro_f1": 0.38047619047619047,
+            "ece": 0.1532252868016561,
+            "abstention_rate": 0.9333333333333333,
+            "per_class_recall": {
+              "Disease Mark": 0.5333333333333333,
+              "Healthy": 0.3333333333333333
+            }
+          },
+          "after": {
+            "accuracy": 0.36666666666666664,
+            "macro_f1": 0.32285714285714284,
+            "ece": 0.18600168426831565,
+            "abstention_rate": 0.9333333333333333,
+            "per_class_recall": {
+              "Disease Mark": 0.39999999999999997,
+              "Healthy": 0.3333333333333333
+            }
+          }
+        },
+        "mobilenetv2_embeddings": {
+          "before": {
+            "accuracy": 0.9666666666666668,
+            "macro_f1": 0.9657142857142856,
+            "ece": 0.1341152052084605,
+            "abstention_rate": 0.03333333333333333,
+            "per_class_recall": {
+              "Disease Mark": 1.0,
+              "Healthy": 0.9333333333333332
+            }
+          },
+          "after": {
+            "accuracy": 0.9333333333333333,
+            "macro_f1": 0.9314285714285713,
+            "ece": 0.10283904671669004,
+            "abstention_rate": 0.06666666666666667,
+            "per_class_recall": {
+              "Disease Mark": 0.9333333333333332,
+              "Healthy": 0.9333333333333332
+            }
+          }
+        }
+      },
+      "reduced_brightness": {
+        "classical_baseline": {
+          "before": {
+            "accuracy": 0.4333333333333333,
+            "macro_f1": 0.38047619047619047,
+            "ece": 0.1532252868016561,
+            "abstention_rate": 0.9333333333333333,
+            "per_class_recall": {
+              "Disease Mark": 0.5333333333333333,
+              "Healthy": 0.3333333333333333
+            }
+          },
+          "after": {
+            "accuracy": 0.4666666666666666,
+            "macro_f1": 0.4128571428571428,
+            "ece": 0.18533882300059004,
+            "abstention_rate": 0.9666666666666668,
+            "per_class_recall": {
+              "Disease Mark": 0.5333333333333333,
+              "Healthy": 0.4
+            }
+          }
+        },
+        "mobilenetv2_embeddings": {
+          "before": {
+            "accuracy": 0.9666666666666668,
+            "macro_f1": 0.9657142857142856,
+            "ece": 0.1341152052084605,
+            "abstention_rate": 0.03333333333333333,
+            "per_class_recall": {
+              "Disease Mark": 1.0,
+              "Healthy": 0.9333333333333332
+            }
+          },
+          "after": {
+            "accuracy": 0.8666666666666668,
+            "macro_f1": 0.8628571428571428,
+            "ece": 0.14432469407717385,
+            "abstention_rate": 0.06666666666666667,
+            "per_class_recall": {
+              "Disease Mark": 0.7999999999999999,
+              "Healthy": 0.9333333333333332
+            }
+          }
+        }
+      },
+      "motion_blur": {
+        "classical_baseline": {
+          "before": {
+            "accuracy": 0.4333333333333333,
+            "macro_f1": 0.38047619047619047,
+            "ece": 0.1532252868016561,
+            "abstention_rate": 0.9333333333333333,
+            "per_class_recall": {
+              "Disease Mark": 0.5333333333333333,
+              "Healthy": 0.3333333333333333
+            }
+          },
+          "after": {
+            "accuracy": 0.4,
+            "macro_f1": 0.3333333333333333,
+            "ece": 0.18539283672968548,
+            "abstention_rate": 0.9666666666666668,
+            "per_class_recall": {
+              "Disease Mark": 0.5333333333333333,
+              "Healthy": 0.26666666666666666
+            }
+          }
+        },
+        "mobilenetv2_embeddings": {
+          "before": {
+            "accuracy": 0.9666666666666668,
+            "macro_f1": 0.9657142857142856,
+            "ece": 0.1341152052084605,
+            "abstention_rate": 0.03333333333333333,
+            "per_class_recall": {
+              "Disease Mark": 1.0,
+              "Healthy": 0.9333333333333332
+            }
+          },
+          "after": {
+            "accuracy": 0.8333333333333333,
+            "macro_f1": 0.824047619047619,
+            "ece": 0.1583067834377289,
+            "abstention_rate": 0.3333333333333333,
+            "per_class_recall": {
+              "Disease Mark": 0.9333333333333332,
+              "Healthy": 0.7333333333333333
+            }
+          }
+        }
+      }
+    },
+    "real_images": 30,
+    "method": "Warm cast, 0.65 brightness multiplier, and horizontal 9-pixel motion-blur kernel applied to held-out fold images in memory; models fit on original training folds only. No perturbed files were written."
+  },
+  "AT-03_device_test": "NOT RUN; no real second device is represented"
+}

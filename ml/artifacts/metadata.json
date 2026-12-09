@@ -1,0 +1,12 @@
+{
+  "model_version": "leaflens-real-v1",
+  "seed": 2026,
+  "image_size": 224,
+  "classes": [
+    "Healthy",
+    "Visible Stress",
+    "Disease Mark"
+  ],
+  "epochs": 10,
+  "mobile_weights": "imagenet"
+}

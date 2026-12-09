@@ -1,0 +1,6278 @@
+[
+  {
+    "dataSource": "synthetic_demo",
+    "modelId": "stage2_disease_mobilenetv2",
+    "modelName": "Stage 2: MobileNetV2 + Botanical Pathology Detector (5 Classes)",
+    "taskType": "disease_detection",
+    "trainedAt": "2026-12-08T13:15:39.619Z",
+    "trainSamples": 120,
+    "testSamples": 30,
+    "trainGroups": 60,
+    "testGroups": 15,
+    "groupLeakageCount": 0,
+    "abstentionThreshold": 0.55,
+    "classLabels": [
+      "Healthy",
+      "Leaf Spot & Blight",
+      "Powdery & Sooty Mildew",
+      "Chlorosis & Leaf Curl",
+      "Bacterial Canker & Rust"
+    ],
+    "accuracy": 0.9666666666666667,
+    "macroF1": 0.9555555555555555,
+    "ece": 0.03098979095617932,
+    "abstentionRate": 0.13333333333333333,
+    "selectiveAccuracy": 1,
+    "confusionMatrix": [
+      [
+        15,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "perClass": [
+      {
+        "label": "Healthy",
+        "support": 15,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Leaf Spot & Blight",
+        "support": 5,
+        "precision": 1,
+        "recall": 0.8,
+        "f1Score": 0.888888888888889
+      },
+      {
+        "label": "Powdery & Sooty Mildew",
+        "support": 3,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Chlorosis & Leaf Curl",
+        "support": 3,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Bacterial Canker & Rust",
+        "support": 4,
+        "precision": 0.8,
+        "recall": 1,
+        "f1Score": 0.888888888888889
+      }
+    ],
+    "byLightingGroup": [
+      {
+        "lightingGroup": "daylight_outdoor",
+        "count": 22,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "warm_indoor",
+        "count": 4,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "dim_cluttered",
+        "count": 4,
+        "accuracy": 0.75,
+        "abstainedCount": 4
+      }
+    ],
+    "trainingHistory": [
+      {
+        "epoch": 1,
+        "loss": 1.4223804473876953,
+        "accuracy": 0.47499996423721313,
+        "valLoss": 1.0448846817016602,
+        "valAccuracy": 0.4999999701976776
+      },
+      {
+        "epoch": 2,
+        "loss": 1.0268418788909912,
+        "accuracy": 0.5833333134651184,
+        "valLoss": 0.7696264982223511,
+        "valAccuracy": 0.6999999284744263
+      },
+      {
+        "epoch": 3,
+        "loss": 0.7807649374008179,
+        "accuracy": 0.7916666269302368,
+        "valLoss": 0.5660157203674316,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 4,
+        "loss": 0.5789386630058289,
+        "accuracy": 0.89166659116745,
+        "valLoss": 0.40823107957839966,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 5,
+        "loss": 0.44197094440460205,
+        "accuracy": 0.966666579246521,
+        "valLoss": 0.30345451831817627,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 6,
+        "loss": 0.35247179865837097,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.23125027120113373,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 7,
+        "loss": 0.2920962870121002,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.18954366445541382,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 8,
+        "loss": 0.26291126012802124,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.16901452839374542,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 9,
+        "loss": 0.24024011194705963,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.14720718562602997,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 10,
+        "loss": 0.21716472506523132,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.13556213676929474,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 11,
+        "loss": 0.1961531639099121,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.12979187071323395,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 12,
+        "loss": 0.19226498901844025,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.118740014731884,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 13,
+        "loss": 0.1701650321483612,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.12153739482164383,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 14,
+        "loss": 0.1599191576242447,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.1198432669043541,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 15,
+        "loss": 0.15314403176307678,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10951833426952362,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 16,
+        "loss": 0.1466604620218277,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10470280051231384,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 17,
+        "loss": 0.13545098900794983,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09968608617782593,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 18,
+        "loss": 0.13380709290504456,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10413374751806259,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 19,
+        "loss": 0.1255212426185608,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09902820736169815,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 20,
+        "loss": 0.12094607949256897,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10160528123378754,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 21,
+        "loss": 0.11834953725337982,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10994967818260193,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 22,
+        "loss": 0.12364400923252106,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.11400938034057617,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 23,
+        "loss": 0.11509449779987335,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10341057926416397,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 24,
+        "loss": 0.11092079430818558,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09762915223836899,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 25,
+        "loss": 0.1053626760840416,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10277868062257767,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 26,
+        "loss": 0.10409403592348099,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09358114004135132,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 27,
+        "loss": 0.1023947224020958,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09401916712522507,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 28,
+        "loss": 0.09822744876146317,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09486325085163116,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 29,
+        "loss": 0.09072232246398926,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.08818133920431137,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 30,
+        "loss": 0.08978193253278732,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.08321899175643921,
+        "valAccuracy": 0.966666579246521
+      }
+    ]
+  },
+  {
+    "dataSource": "synthetic_demo",
+    "modelId": "stage1_plant_mobilenetv2",
+    "modelName": "Stage 1: MobileNetV2 Plant Identifier (15 Species)",
+    "taskType": "plant_identification",
+    "trainedAt": "2026-12-08T13:15:39.619Z",
+    "trainSamples": 120,
+    "testSamples": 30,
+    "trainGroups": 60,
+    "testGroups": 15,
+    "groupLeakageCount": 0,
+    "abstentionThreshold": 0.35,
+    "classLabels": [
+      "Mango",
+      "Guava",
+      "Hibiscus",
+      "Rose",
+      "Almond",
+      "Pomegranate",
+      "Jackfruit",
+      "Neem",
+      "Jasmine",
+      "Indian Gooseberry (Amla)",
+      "Tomato",
+      "Chilli",
+      "Brinjal",
+      "Banana",
+      "Curry Leaves"
+    ],
+    "accuracy": 0.9333333333333333,
+    "macroF1": 0.9288888888888889,
+    "ece": 0.26622848154441714,
+    "abstentionRate": 0.03333333333333333,
+    "selectiveAccuracy": 0.9310344827586207,
+    "confusionMatrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "perClass": [
+      {
+        "label": "Mango",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Guava",
+        "support": 2,
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1Score": 0.8
+      },
+      {
+        "label": "Hibiscus",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Rose",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Almond",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Pomegranate",
+        "support": 2,
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1Score": 0.8
+      },
+      {
+        "label": "Jackfruit",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Neem",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Jasmine",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Indian Gooseberry (Amla)",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Tomato",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Chilli",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Brinjal",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Banana",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Curry Leaves",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      }
+    ],
+    "byLightingGroup": [
+      {
+        "lightingGroup": "daylight_outdoor",
+        "count": 22,
+        "accuracy": 1,
+        "abstainedCount": 1
+      },
+      {
+        "lightingGroup": "warm_indoor",
+        "count": 4,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "dim_cluttered",
+        "count": 4,
+        "accuracy": 0.5,
+        "abstainedCount": 0
+      }
+    ],
+    "trainingHistory": [
+      {
+        "epoch": 1,
+        "loss": 2.690682888031006,
+        "accuracy": 0.19999998807907104,
+        "valLoss": 2.3529722690582275,
+        "valAccuracy": 0.5999999642372131
+      },
+      {
+        "epoch": 2,
+        "loss": 2.167836904525757,
+        "accuracy": 0.6999999284744263,
+        "valLoss": 1.9734106063842773,
+        "valAccuracy": 0.7333332896232605
+      },
+      {
+        "epoch": 3,
+        "loss": 1.7032763957977295,
+        "accuracy": 0.8833332657814026,
+        "valLoss": 1.5923590660095215,
+        "valAccuracy": 0.7999999523162842
+      },
+      {
+        "epoch": 4,
+        "loss": 1.3298664093017578,
+        "accuracy": 0.9333332777023315,
+        "valLoss": 1.2726352214813232,
+        "valAccuracy": 0.7999999523162842
+      },
+      {
+        "epoch": 5,
+        "loss": 0.999927282333374,
+        "accuracy": 0.9583332538604736,
+        "valLoss": 1.0408027172088623,
+        "valAccuracy": 0.8333332538604736
+      },
+      {
+        "epoch": 6,
+        "loss": 0.8103739023208618,
+        "accuracy": 0.9583332538604736,
+        "valLoss": 0.8777424693107605,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 7,
+        "loss": 0.6859162449836731,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.7805334329605103,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 8,
+        "loss": 0.5944886803627014,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.7246122360229492,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 9,
+        "loss": 0.5462590456008911,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.6751413345336914,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 10,
+        "loss": 0.48728147149086,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.6517854928970337,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 11,
+        "loss": 0.46914640069007874,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.6114456057548523,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 12,
+        "loss": 0.4397926330566406,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6031697988510132,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 13,
+        "loss": 0.40909621119499207,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5951923727989197,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 14,
+        "loss": 0.3923216760158539,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5721863508224487,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 15,
+        "loss": 0.37039047479629517,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5713683366775513,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 16,
+        "loss": 0.35091474652290344,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5712348818778992,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 17,
+        "loss": 0.34060636162757874,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5690772533416748,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 18,
+        "loss": 0.3318929970264435,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5584997534751892,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 19,
+        "loss": 0.3233446180820465,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5424028038978577,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 20,
+        "loss": 0.3083474934101105,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5562272071838379,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 21,
+        "loss": 0.30597835779190063,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5313155055046082,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 22,
+        "loss": 0.294988751411438,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5583157539367676,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 23,
+        "loss": 0.29972973465919495,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5285021066665649,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 24,
+        "loss": 0.28588709235191345,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5439117550849915,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 25,
+        "loss": 0.27223747968673706,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5333593487739563,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 26,
+        "loss": 0.26484185457229614,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5303510427474976,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 27,
+        "loss": 0.26131993532180786,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5320371985435486,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 28,
+        "loss": 0.252200186252594,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5236961841583252,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 29,
+        "loss": 0.24336744844913483,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5005651712417603,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 30,
+        "loss": 0.24225297570228577,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.4861479699611664,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 31,
+        "loss": 0.2399255931377411,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5183366537094116,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 32,
+        "loss": 0.2307463437318802,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5158856511116028,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 33,
+        "loss": 0.23043616116046906,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5235934853553772,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 34,
+        "loss": 0.22307460010051727,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5333132147789001,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 35,
+        "loss": 0.22649849951267242,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5253403186798096,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 36,
+        "loss": 0.21872496604919434,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.4995167851448059,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 37,
+        "loss": 0.21432067453861237,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.49884703755378723,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 38,
+        "loss": 0.2166329026222229,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.4890962243080139,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 39,
+        "loss": 0.2088606208562851,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.48941710591316223,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 40,
+        "loss": 0.20731084048748016,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.48402833938598633,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 41,
+        "loss": 0.20017637312412262,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.4956079125404358,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 42,
+        "loss": 0.19540388882160187,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.47712698578834534,
+        "valAccuracy": 0.9333332777023315
+      }
+    ]
+  },
+  {
+    "dataSource": "synthetic_demo",
+    "modelId": "stage2_disease_mobilenetv2",
+    "modelName": "Stage 2: MobileNetV2 + Botanical Pathology Detector (5 Classes)",
+    "taskType": "disease_detection",
+    "trainedAt": "2026-12-08T13:15:33.234Z",
+    "trainSamples": 120,
+    "testSamples": 30,
+    "trainGroups": 60,
+    "testGroups": 15,
+    "groupLeakageCount": 0,
+    "abstentionThreshold": 0.55,
+    "classLabels": [
+      "Healthy",
+      "Leaf Spot & Blight",
+      "Powdery & Sooty Mildew",
+      "Chlorosis & Leaf Curl",
+      "Bacterial Canker & Rust"
+    ],
+    "accuracy": 0.9666666666666667,
+    "macroF1": 0.9428571428571428,
+    "ece": 0.06447846392790474,
+    "abstentionRate": 0.13333333333333333,
+    "selectiveAccuracy": 1,
+    "confusionMatrix": [
+      [
+        15,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        3
+      ]
+    ],
+    "perClass": [
+      {
+        "label": "Healthy",
+        "support": 15,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Leaf Spot & Blight",
+        "support": 5,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Powdery & Sooty Mildew",
+        "support": 3,
+        "precision": 0.75,
+        "recall": 1,
+        "f1Score": 0.8571428571428571
+      },
+      {
+        "label": "Chlorosis & Leaf Curl",
+        "support": 3,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Bacterial Canker & Rust",
+        "support": 4,
+        "precision": 1,
+        "recall": 0.75,
+        "f1Score": 0.8571428571428571
+      }
+    ],
+    "byLightingGroup": [
+      {
+        "lightingGroup": "daylight_outdoor",
+        "count": 22,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "warm_indoor",
+        "count": 4,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "dim_cluttered",
+        "count": 4,
+        "accuracy": 0.75,
+        "abstainedCount": 4
+      }
+    ],
+    "trainingHistory": [
+      {
+        "epoch": 1,
+        "loss": 1.3848098516464233,
+        "accuracy": 0.4833332896232605,
+        "valLoss": 1.0141751766204834,
+        "valAccuracy": 0.4999999701976776
+      },
+      {
+        "epoch": 2,
+        "loss": 1.0223973989486694,
+        "accuracy": 0.5416666269302368,
+        "valLoss": 0.7363132238388062,
+        "valAccuracy": 0.6999999284744263
+      },
+      {
+        "epoch": 3,
+        "loss": 0.7595250010490417,
+        "accuracy": 0.8666666150093079,
+        "valLoss": 0.5563552975654602,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 4,
+        "loss": 0.5490004420280457,
+        "accuracy": 0.9333332777023315,
+        "valLoss": 0.39307674765586853,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 5,
+        "loss": 0.437099426984787,
+        "accuracy": 0.9499999284744263,
+        "valLoss": 0.2990487813949585,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 6,
+        "loss": 0.35196056962013245,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.23843185603618622,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 7,
+        "loss": 0.30823978781700134,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.20529116690158844,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 8,
+        "loss": 0.2612726092338562,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.16850785911083221,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 9,
+        "loss": 0.23846693336963654,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.14329543709754944,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 10,
+        "loss": 0.21643345057964325,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.14069168269634247,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 11,
+        "loss": 0.20012009143829346,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.12791472673416138,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 12,
+        "loss": 0.18220160901546478,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.12790262699127197,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 13,
+        "loss": 0.17453089356422424,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.11522743850946426,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 14,
+        "loss": 0.1645006239414215,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.1092534288764,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 15,
+        "loss": 0.15851710736751556,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.11392270773649216,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 16,
+        "loss": 0.1435941904783249,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10851389169692993,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 17,
+        "loss": 0.1467289924621582,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09856776893138885,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 18,
+        "loss": 0.1405288726091385,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09836215525865555,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 19,
+        "loss": 0.13047558069229126,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09534434229135513,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 20,
+        "loss": 0.11637046188116074,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09630875289440155,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 21,
+        "loss": 0.11836802214384079,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09291264414787292,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 22,
+        "loss": 0.11666633188724518,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09549862891435623,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 23,
+        "loss": 0.11606854200363159,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.0894186794757843,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 24,
+        "loss": 0.11121858656406403,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.101302869617939,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 25,
+        "loss": 0.11093612015247345,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09344466775655746,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 26,
+        "loss": 0.1061326265335083,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09288163483142853,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 27,
+        "loss": 0.10669971257448196,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.08934079110622406,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 28,
+        "loss": 0.10245449841022491,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.096683569252491,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 29,
+        "loss": 0.08948768675327301,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09302644431591034,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 30,
+        "loss": 0.09129960089921951,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09271115064620972,
+        "valAccuracy": 0.966666579246521
+      }
+    ]
+  },
+  {
+    "dataSource": "synthetic_demo",
+    "modelId": "stage1_plant_mobilenetv2",
+    "modelName": "Stage 1: MobileNetV2 Plant Identifier (15 Species)",
+    "taskType": "plant_identification",
+    "trainedAt": "2026-12-08T13:15:33.234Z",
+    "trainSamples": 120,
+    "testSamples": 30,
+    "trainGroups": 60,
+    "testGroups": 15,
+    "groupLeakageCount": 0,
+    "abstentionThreshold": 0.35,
+    "classLabels": [
+      "Mango",
+      "Guava",
+      "Hibiscus",
+      "Rose",
+      "Almond",
+      "Pomegranate",
+      "Jackfruit",
+      "Neem",
+      "Jasmine",
+      "Indian Gooseberry (Amla)",
+      "Tomato",
+      "Chilli",
+      "Brinjal",
+      "Banana",
+      "Curry Leaves"
+    ],
+    "accuracy": 0.8666666666666667,
+    "macroF1": 0.8622222222222221,
+    "ece": 0.20281711005006212,
+    "abstentionRate": 0.06666666666666667,
+    "selectiveAccuracy": 0.8928571428571429,
+    "confusionMatrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "perClass": [
+      {
+        "label": "Mango",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Guava",
+        "support": 2,
+        "precision": 0.5,
+        "recall": 1,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Hibiscus",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Rose",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Almond",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Pomegranate",
+        "support": 2,
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1Score": 0.8
+      },
+      {
+        "label": "Jackfruit",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Neem",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Jasmine",
+        "support": 2,
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1Score": 0.8
+      },
+      {
+        "label": "Indian Gooseberry (Amla)",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Tomato",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Chilli",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Brinjal",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Banana",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Curry Leaves",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      }
+    ],
+    "byLightingGroup": [
+      {
+        "lightingGroup": "daylight_outdoor",
+        "count": 22,
+        "accuracy": 0.9090909090909091,
+        "abstainedCount": 2
+      },
+      {
+        "lightingGroup": "warm_indoor",
+        "count": 4,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "dim_cluttered",
+        "count": 4,
+        "accuracy": 0.5,
+        "abstainedCount": 0
+      }
+    ],
+    "trainingHistory": [
+      {
+        "epoch": 1,
+        "loss": 2.698641777038574,
+        "accuracy": 0.14166665077209473,
+        "valLoss": 2.3690857887268066,
+        "valAccuracy": 0.5666666030883789
+      },
+      {
+        "epoch": 2,
+        "loss": 2.2286171913146973,
+        "accuracy": 0.6499999761581421,
+        "valLoss": 2.0080575942993164,
+        "valAccuracy": 0.6666666269302368
+      },
+      {
+        "epoch": 3,
+        "loss": 1.751093864440918,
+        "accuracy": 0.8166666030883789,
+        "valLoss": 1.6204639673233032,
+        "valAccuracy": 0.7666666507720947
+      },
+      {
+        "epoch": 4,
+        "loss": 1.3483638763427734,
+        "accuracy": 0.8749999403953552,
+        "valLoss": 1.294140338897705,
+        "valAccuracy": 0.7999999523162842
+      },
+      {
+        "epoch": 5,
+        "loss": 1.0136849880218506,
+        "accuracy": 0.9583332538604736,
+        "valLoss": 1.0479655265808105,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 6,
+        "loss": 0.8039689660072327,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.8854275941848755,
+        "valAccuracy": 0.8333332538604736
+      },
+      {
+        "epoch": 7,
+        "loss": 0.7192710041999817,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.7813675999641418,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 8,
+        "loss": 0.6165398955345154,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.7272143959999084,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 9,
+        "loss": 0.5582479238510132,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.6805328130722046,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 10,
+        "loss": 0.48566603660583496,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6263912320137024,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 11,
+        "loss": 0.46872302889823914,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6226148009300232,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 12,
+        "loss": 0.44275063276290894,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6214116215705872,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 13,
+        "loss": 0.41383832693099976,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5798784494400024,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 14,
+        "loss": 0.3903455436229706,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6006858348846436,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 15,
+        "loss": 0.3729258179664612,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5580490827560425,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 16,
+        "loss": 0.36270323395729065,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5890499949455261,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 17,
+        "loss": 0.3460347056388855,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5572851300239563,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 18,
+        "loss": 0.33716222643852234,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5249530076980591,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 19,
+        "loss": 0.33723583817481995,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5621189475059509,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 20,
+        "loss": 0.3192289471626282,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5656177997589111,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 21,
+        "loss": 0.30362668633461,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5693355798721313,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 22,
+        "loss": 0.3038136065006256,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.529177188873291,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 23,
+        "loss": 0.2895224094390869,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5307427048683167,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 24,
+        "loss": 0.27170392870903015,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5483046770095825,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 25,
+        "loss": 0.2751959264278412,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5461205840110779,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 26,
+        "loss": 0.26603418588638306,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5205458998680115,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 27,
+        "loss": 0.2568480372428894,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5495002269744873,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 28,
+        "loss": 0.25502660870552063,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5414407253265381,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 29,
+        "loss": 0.24717020988464355,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5229848027229309,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 30,
+        "loss": 0.24829275906085968,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5344043374061584,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 31,
+        "loss": 0.24246738851070404,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5174762010574341,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 32,
+        "loss": 0.2357189953327179,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5267267823219299,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 33,
+        "loss": 0.23505103588104248,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.49630430340766907,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 34,
+        "loss": 0.22424213588237762,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.527084231376648,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 35,
+        "loss": 0.23483936488628387,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5246793031692505,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 36,
+        "loss": 0.2364531308412552,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5039860010147095,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 37,
+        "loss": 0.22289185225963593,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5363443493843079,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 38,
+        "loss": 0.21225567162036896,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5104960799217224,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 39,
+        "loss": 0.21044477820396423,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5116012692451477,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 40,
+        "loss": 0.20214098691940308,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.4989377558231354,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 41,
+        "loss": 0.20525944232940674,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5056552290916443,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 42,
+        "loss": 0.19825397431850433,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5237993597984314,
+        "valAccuracy": 0.8666666150093079
+      }
+    ]
+  },
+  {
+    "dataSource": "synthetic_demo",
+    "modelId": "stage2_disease_mobilenetv2",
+    "modelName": "Stage 2: MobileNetV2 + Botanical Pathology Detector (5 Classes)",
+    "taskType": "disease_detection",
+    "trainedAt": "2026-12-08T13:14:26.543Z",
+    "trainSamples": 120,
+    "testSamples": 30,
+    "trainGroups": 60,
+    "testGroups": 15,
+    "groupLeakageCount": 0,
+    "abstentionThreshold": 0.55,
+    "classLabels": [
+      "Healthy",
+      "Leaf Spot & Blight",
+      "Powdery & Sooty Mildew",
+      "Chlorosis & Leaf Curl",
+      "Bacterial Canker & Rust"
+    ],
+    "accuracy": 0.9666666666666667,
+    "macroF1": 0.9555555555555555,
+    "ece": 0.028582913676897657,
+    "abstentionRate": 0.13333333333333333,
+    "selectiveAccuracy": 1,
+    "confusionMatrix": [
+      [
+        15,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "perClass": [
+      {
+        "label": "Healthy",
+        "support": 15,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Leaf Spot & Blight",
+        "support": 5,
+        "precision": 1,
+        "recall": 0.8,
+        "f1Score": 0.888888888888889
+      },
+      {
+        "label": "Powdery & Sooty Mildew",
+        "support": 3,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Chlorosis & Leaf Curl",
+        "support": 3,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Bacterial Canker & Rust",
+        "support": 4,
+        "precision": 0.8,
+        "recall": 1,
+        "f1Score": 0.888888888888889
+      }
+    ],
+    "byLightingGroup": [
+      {
+        "lightingGroup": "daylight_outdoor",
+        "count": 22,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "warm_indoor",
+        "count": 4,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "dim_cluttered",
+        "count": 4,
+        "accuracy": 0.75,
+        "abstainedCount": 4
+      }
+    ],
+    "trainingHistory": [
+      {
+        "epoch": 1,
+        "loss": 1.4311589002609253,
+        "accuracy": 0.4416666328907013,
+        "valLoss": 1.0301109552383423,
+        "valAccuracy": 0.5333333015441895
+      },
+      {
+        "epoch": 2,
+        "loss": 1.0151641368865967,
+        "accuracy": 0.5833333134651184,
+        "valLoss": 0.7624841928482056,
+        "valAccuracy": 0.7999999523162842
+      },
+      {
+        "epoch": 3,
+        "loss": 0.7684440612792969,
+        "accuracy": 0.8416666388511658,
+        "valLoss": 0.5708131790161133,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 4,
+        "loss": 0.5888960361480713,
+        "accuracy": 0.9166666269302368,
+        "valLoss": 0.4231679141521454,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 5,
+        "loss": 0.44548299908638,
+        "accuracy": 0.966666579246521,
+        "valLoss": 0.3153132200241089,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 6,
+        "loss": 0.37029439210891724,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.24522826075553894,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 7,
+        "loss": 0.3080373704433441,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.1974593698978424,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 8,
+        "loss": 0.26980531215667725,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.1707519292831421,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 9,
+        "loss": 0.23901259899139404,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.14848585426807404,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 10,
+        "loss": 0.2169201672077179,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.1410040408372879,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 11,
+        "loss": 0.19255688786506653,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.13220225274562836,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 12,
+        "loss": 0.1853817254304886,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.11946723610162735,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 13,
+        "loss": 0.17656083405017853,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.11562173813581467,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 14,
+        "loss": 0.15879613161087036,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.11868999153375626,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 15,
+        "loss": 0.15362568199634552,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.1074042096734047,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 16,
+        "loss": 0.1562303900718689,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.10153157263994217,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 17,
+        "loss": 0.15204162895679474,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.12699933350086212,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 18,
+        "loss": 0.1349581778049469,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.11020949482917786,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 19,
+        "loss": 0.1361503005027771,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10785744339227676,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 20,
+        "loss": 0.12591511011123657,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.11241544783115387,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 21,
+        "loss": 0.12918519973754883,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.101060651242733,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 22,
+        "loss": 0.12381935864686966,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.084858238697052,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 23,
+        "loss": 0.11002101004123688,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.08834847807884216,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 24,
+        "loss": 0.10964684933423996,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.091606006026268,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 25,
+        "loss": 0.10598543286323547,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09555960446596146,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 26,
+        "loss": 0.0995279997587204,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.0900707021355629,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 27,
+        "loss": 0.10097724944353104,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09046778827905655,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 28,
+        "loss": 0.09330493211746216,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.08730066567659378,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 29,
+        "loss": 0.09912753105163574,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.0918460339307785,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 30,
+        "loss": 0.09629744291305542,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.08810918778181076,
+        "valAccuracy": 0.966666579246521
+      }
+    ]
+  },
+  {
+    "dataSource": "synthetic_demo",
+    "modelId": "stage1_plant_mobilenetv2",
+    "modelName": "Stage 1: MobileNetV2 Plant Identifier (15 Species)",
+    "taskType": "plant_identification",
+    "trainedAt": "2026-12-08T13:14:26.543Z",
+    "trainSamples": 120,
+    "testSamples": 30,
+    "trainGroups": 60,
+    "testGroups": 15,
+    "groupLeakageCount": 0,
+    "abstentionThreshold": 0.35,
+    "classLabels": [
+      "Mango",
+      "Guava",
+      "Hibiscus",
+      "Rose",
+      "Almond",
+      "Pomegranate",
+      "Jackfruit",
+      "Neem",
+      "Jasmine",
+      "Indian Gooseberry (Amla)",
+      "Tomato",
+      "Chilli",
+      "Brinjal",
+      "Banana",
+      "Curry Leaves"
+    ],
+    "accuracy": 0.8666666666666667,
+    "macroF1": 0.8622222222222221,
+    "ece": 0.2057551317099131,
+    "abstentionRate": 0.06666666666666667,
+    "selectiveAccuracy": 0.9285714285714286,
+    "confusionMatrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "perClass": [
+      {
+        "label": "Mango",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Guava",
+        "support": 2,
+        "precision": 0.5,
+        "recall": 1,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Hibiscus",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Rose",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Almond",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Pomegranate",
+        "support": 2,
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1Score": 0.8
+      },
+      {
+        "label": "Jackfruit",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Neem",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Jasmine",
+        "support": 2,
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1Score": 0.8
+      },
+      {
+        "label": "Indian Gooseberry (Amla)",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Tomato",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Chilli",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Brinjal",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Banana",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Curry Leaves",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      }
+    ],
+    "byLightingGroup": [
+      {
+        "lightingGroup": "daylight_outdoor",
+        "count": 22,
+        "accuracy": 0.9090909090909091,
+        "abstainedCount": 2
+      },
+      {
+        "lightingGroup": "warm_indoor",
+        "count": 4,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "dim_cluttered",
+        "count": 4,
+        "accuracy": 0.5,
+        "abstainedCount": 0
+      }
+    ],
+    "trainingHistory": [
+      {
+        "epoch": 1,
+        "loss": 2.692176103591919,
+        "accuracy": 0.1666666567325592,
+        "valLoss": 2.3718819618225098,
+        "valAccuracy": 0.46666663885116577
+      },
+      {
+        "epoch": 2,
+        "loss": 2.216914415359497,
+        "accuracy": 0.6749999523162842,
+        "valLoss": 2.0192975997924805,
+        "valAccuracy": 0.6333333253860474
+      },
+      {
+        "epoch": 3,
+        "loss": 1.769989013671875,
+        "accuracy": 0.8083332777023315,
+        "valLoss": 1.628639817237854,
+        "valAccuracy": 0.7999999523162842
+      },
+      {
+        "epoch": 4,
+        "loss": 1.3521819114685059,
+        "accuracy": 0.8833332657814026,
+        "valLoss": 1.2939502000808716,
+        "valAccuracy": 0.8333332538604736
+      },
+      {
+        "epoch": 5,
+        "loss": 1.036036729812622,
+        "accuracy": 0.9499999284744263,
+        "valLoss": 1.0467333793640137,
+        "valAccuracy": 0.7999999523162842
+      },
+      {
+        "epoch": 6,
+        "loss": 0.8408522605895996,
+        "accuracy": 0.9499999284744263,
+        "valLoss": 0.8647258281707764,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 7,
+        "loss": 0.705039918422699,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.7652184367179871,
+        "valAccuracy": 0.7999999523162842
+      },
+      {
+        "epoch": 8,
+        "loss": 0.6034342646598816,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.7063742876052856,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 9,
+        "loss": 0.5346737504005432,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6571640968322754,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 10,
+        "loss": 0.5179834961891174,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.6337794661521912,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 11,
+        "loss": 0.484000563621521,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6396806836128235,
+        "valAccuracy": 0.8333332538604736
+      },
+      {
+        "epoch": 12,
+        "loss": 0.4465850293636322,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5958947539329529,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 13,
+        "loss": 0.4346280097961426,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.5930352210998535,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 14,
+        "loss": 0.402644544839859,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6238178610801697,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 15,
+        "loss": 0.38931700587272644,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5687488913536072,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 16,
+        "loss": 0.371787428855896,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.5682191848754883,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 17,
+        "loss": 0.3488110899925232,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5878757238388062,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 18,
+        "loss": 0.34962642192840576,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5656994581222534,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 19,
+        "loss": 0.32428261637687683,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5661306977272034,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 20,
+        "loss": 0.3145076632499695,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.554977536201477,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 21,
+        "loss": 0.3053668439388275,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5808326601982117,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 22,
+        "loss": 0.29720234870910645,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5381890535354614,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 23,
+        "loss": 0.30012771487236023,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5505300760269165,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 24,
+        "loss": 0.2850125730037689,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5585100054740906,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 25,
+        "loss": 0.28586363792419434,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5255976915359497,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 26,
+        "loss": 0.27313587069511414,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5181033611297607,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 27,
+        "loss": 0.2657272219657898,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5304247140884399,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 28,
+        "loss": 0.2597213685512543,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5402677655220032,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 29,
+        "loss": 0.24911610782146454,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5140422582626343,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 30,
+        "loss": 0.2467159777879715,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5218589901924133,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 31,
+        "loss": 0.24572499096393585,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5343700647354126,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 32,
+        "loss": 0.241176038980484,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.527551531791687,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 33,
+        "loss": 0.23841062188148499,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5327441692352295,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 34,
+        "loss": 0.23348788917064667,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5122184157371521,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 35,
+        "loss": 0.2348557710647583,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5389116406440735,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 36,
+        "loss": 0.22845441102981567,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5116412043571472,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 37,
+        "loss": 0.21892625093460083,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.49560606479644775,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 38,
+        "loss": 0.21780924499034882,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5198169350624084,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 39,
+        "loss": 0.21438905596733093,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.4950690269470215,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 40,
+        "loss": 0.20858420431613922,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.506492018699646,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 41,
+        "loss": 0.2044333815574646,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5317839980125427,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 42,
+        "loss": 0.20293600857257843,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5156041383743286,
+        "valAccuracy": 0.8999999761581421
+      }
+    ]
+  },
+  {
+    "dataSource": "synthetic_demo",
+    "modelId": "stage2_disease_mobilenetv2",
+    "modelName": "Stage 2: MobileNetV2 + Botanical Pathology Detector (5 Classes)",
+    "taskType": "disease_detection",
+    "trainedAt": "2026-12-08T13:13:36.148Z",
+    "trainSamples": 120,
+    "testSamples": 30,
+    "trainGroups": 60,
+    "testGroups": 15,
+    "groupLeakageCount": 0,
+    "abstentionThreshold": 0.45,
+    "classLabels": [
+      "Healthy",
+      "Leaf Spot & Blight",
+      "Powdery & Sooty Mildew",
+      "Chlorosis & Leaf Curl",
+      "Bacterial Canker & Rust"
+    ],
+    "accuracy": 1,
+    "macroF1": 1,
+    "ece": 0.06514751315116886,
+    "abstentionRate": 0.13333333333333333,
+    "selectiveAccuracy": 1,
+    "confusionMatrix": [
+      [
+        15,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "perClass": [
+      {
+        "label": "Healthy",
+        "support": 15,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Leaf Spot & Blight",
+        "support": 5,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Powdery & Sooty Mildew",
+        "support": 3,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Chlorosis & Leaf Curl",
+        "support": 3,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Bacterial Canker & Rust",
+        "support": 4,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      }
+    ],
+    "byLightingGroup": [
+      {
+        "lightingGroup": "daylight_outdoor",
+        "count": 22,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "warm_indoor",
+        "count": 4,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "dim_cluttered",
+        "count": 4,
+        "accuracy": 1,
+        "abstainedCount": 4
+      }
+    ],
+    "trainingHistory": [
+      {
+        "epoch": 1,
+        "loss": 1.3761416673660278,
+        "accuracy": 0.44999998807907104,
+        "valLoss": 0.9796916246414185,
+        "valAccuracy": 0.5333333015441895
+      },
+      {
+        "epoch": 2,
+        "loss": 0.9523177742958069,
+        "accuracy": 0.6249999403953552,
+        "valLoss": 0.7354416847229004,
+        "valAccuracy": 0.8333332538604736
+      },
+      {
+        "epoch": 3,
+        "loss": 0.725034773349762,
+        "accuracy": 0.9083333015441895,
+        "valLoss": 0.5605559945106506,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 4,
+        "loss": 0.5464825630187988,
+        "accuracy": 0.9416666030883789,
+        "valLoss": 0.40732869505882263,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 5,
+        "loss": 0.4400508999824524,
+        "accuracy": 0.9416666030883789,
+        "valLoss": 0.30191299319267273,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 6,
+        "loss": 0.36609557271003723,
+        "accuracy": 0.966666579246521,
+        "valLoss": 0.26702192425727844,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 7,
+        "loss": 0.31175467371940613,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.19840338826179504,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 8,
+        "loss": 0.2670624554157257,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.17164283990859985,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 9,
+        "loss": 0.24910223484039307,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.15665097534656525,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 10,
+        "loss": 0.21833740174770355,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.14514368772506714,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 11,
+        "loss": 0.19831247627735138,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.13217100501060486,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 12,
+        "loss": 0.1830005645751953,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.12266459316015244,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 13,
+        "loss": 0.17013005912303925,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.12397347390651703,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 14,
+        "loss": 0.17023006081581116,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.12885572016239166,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 15,
+        "loss": 0.15846005082130432,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.11255861818790436,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 16,
+        "loss": 0.14980535209178925,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.1148446574807167,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 17,
+        "loss": 0.13600055873394012,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10201093554496765,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 18,
+        "loss": 0.12945939600467682,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.101492740213871,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 19,
+        "loss": 0.1328209638595581,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10810689628124237,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 20,
+        "loss": 0.1219455823302269,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10518702864646912,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 21,
+        "loss": 0.11879332363605499,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09930349141359329,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 22,
+        "loss": 0.11311254650354385,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09847066551446915,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 23,
+        "loss": 0.10704278200864792,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09432477504014969,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 24,
+        "loss": 0.10189006477594376,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10235083103179932,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 25,
+        "loss": 0.10363541543483734,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09337984770536423,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 26,
+        "loss": 0.1010492742061615,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09630709141492844,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 27,
+        "loss": 0.1045423299074173,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.11093162000179291,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 28,
+        "loss": 0.09025177359580994,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09545313566923141,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 29,
+        "loss": 0.09230614453554153,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.08457976579666138,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 30,
+        "loss": 0.0893259197473526,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.08577287197113037,
+        "valAccuracy": 1
+      }
+    ]
+  },
+  {
+    "dataSource": "synthetic_demo",
+    "modelId": "stage1_plant_mobilenetv2",
+    "modelName": "Stage 1: MobileNetV2 Plant Identifier (15 Species)",
+    "taskType": "plant_identification",
+    "trainedAt": "2026-12-08T13:13:36.148Z",
+    "trainSamples": 120,
+    "testSamples": 30,
+    "trainGroups": 60,
+    "testGroups": 15,
+    "groupLeakageCount": 0,
+    "abstentionThreshold": 0.35,
+    "classLabels": [
+      "Mango",
+      "Guava",
+      "Hibiscus",
+      "Rose",
+      "Almond",
+      "Pomegranate",
+      "Jackfruit",
+      "Neem",
+      "Jasmine",
+      "Indian Gooseberry (Amla)",
+      "Tomato",
+      "Chilli",
+      "Brinjal",
+      "Banana",
+      "Curry Leaves"
+    ],
+    "accuracy": 0.9333333333333333,
+    "macroF1": 0.9288888888888889,
+    "ece": 0.26464137054817083,
+    "abstentionRate": 0.03333333333333333,
+    "selectiveAccuracy": 0.9310344827586207,
+    "confusionMatrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "perClass": [
+      {
+        "label": "Mango",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Guava",
+        "support": 2,
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1Score": 0.8
+      },
+      {
+        "label": "Hibiscus",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Rose",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Almond",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Pomegranate",
+        "support": 2,
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1Score": 0.8
+      },
+      {
+        "label": "Jackfruit",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Neem",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Jasmine",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Indian Gooseberry (Amla)",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Tomato",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Chilli",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Brinjal",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Banana",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Curry Leaves",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      }
+    ],
+    "byLightingGroup": [
+      {
+        "lightingGroup": "daylight_outdoor",
+        "count": 22,
+        "accuracy": 1,
+        "abstainedCount": 1
+      },
+      {
+        "lightingGroup": "warm_indoor",
+        "count": 4,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "dim_cluttered",
+        "count": 4,
+        "accuracy": 0.5,
+        "abstainedCount": 0
+      }
+    ],
+    "trainingHistory": [
+      {
+        "epoch": 1,
+        "loss": 2.673189640045166,
+        "accuracy": 0.1249999925494194,
+        "valLoss": 2.3316497802734375,
+        "valAccuracy": 0.5666666030883789
+      },
+      {
+        "epoch": 2,
+        "loss": 2.1454272270202637,
+        "accuracy": 0.7249999642372131,
+        "valLoss": 1.94051194190979,
+        "valAccuracy": 0.7333332896232605
+      },
+      {
+        "epoch": 3,
+        "loss": 1.6904664039611816,
+        "accuracy": 0.8749999403953552,
+        "valLoss": 1.5606054067611694,
+        "valAccuracy": 0.7666666507720947
+      },
+      {
+        "epoch": 4,
+        "loss": 1.285025954246521,
+        "accuracy": 0.9166666269302368,
+        "valLoss": 1.2571409940719604,
+        "valAccuracy": 0.7999999523162842
+      },
+      {
+        "epoch": 5,
+        "loss": 1.0275366306304932,
+        "accuracy": 0.9083333015441895,
+        "valLoss": 1.033940076828003,
+        "valAccuracy": 0.8333332538604736
+      },
+      {
+        "epoch": 6,
+        "loss": 0.8119913339614868,
+        "accuracy": 0.9583332538604736,
+        "valLoss": 0.8774367570877075,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 7,
+        "loss": 0.6939644813537598,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.7899240851402283,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 8,
+        "loss": 0.6094225645065308,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.721519410610199,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 9,
+        "loss": 0.5304678678512573,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.6878387331962585,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 10,
+        "loss": 0.5005018711090088,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6395215392112732,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 11,
+        "loss": 0.4797767102718353,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6124317646026611,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 12,
+        "loss": 0.43652862310409546,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6237630248069763,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 13,
+        "loss": 0.4139566421508789,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5724692940711975,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 14,
+        "loss": 0.40779024362564087,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5699270963668823,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 15,
+        "loss": 0.3887450098991394,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5979032516479492,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 16,
+        "loss": 0.36667340993881226,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5766218304634094,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 17,
+        "loss": 0.3612428307533264,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5546314120292664,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 18,
+        "loss": 0.345289945602417,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5885279178619385,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 19,
+        "loss": 0.32512032985687256,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5720547437667847,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 20,
+        "loss": 0.317714124917984,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5352455973625183,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 21,
+        "loss": 0.3106952905654907,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5596356391906738,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 22,
+        "loss": 0.2995823621749878,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5453572869300842,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 23,
+        "loss": 0.2988269627094269,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5381283760070801,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 24,
+        "loss": 0.29598844051361084,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5501903295516968,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 25,
+        "loss": 0.27880218625068665,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5216156840324402,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 26,
+        "loss": 0.2711929678916931,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5161372423171997,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 27,
+        "loss": 0.2672927677631378,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5524336099624634,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 28,
+        "loss": 0.25886183977127075,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5104867815971375,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 29,
+        "loss": 0.2553369104862213,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5307646989822388,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 30,
+        "loss": 0.249446839094162,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5394195318222046,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 31,
+        "loss": 0.2491375356912613,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5049324631690979,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 32,
+        "loss": 0.24070563912391663,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.49793779850006104,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 33,
+        "loss": 0.2373155802488327,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5240115523338318,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 34,
+        "loss": 0.22506827116012573,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5069191455841064,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 35,
+        "loss": 0.22264888882637024,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5035850405693054,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 36,
+        "loss": 0.2258753478527069,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5385866761207581,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 37,
+        "loss": 0.22034697234630585,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5098734498023987,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 38,
+        "loss": 0.21799342334270477,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5000070333480835,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 39,
+        "loss": 0.21514074504375458,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5004422068595886,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 40,
+        "loss": 0.21300539374351501,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.4765187203884125,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 41,
+        "loss": 0.2066223919391632,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.4893181622028351,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 42,
+        "loss": 0.20499970018863678,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.4877593517303467,
+        "valAccuracy": 0.9333332777023315
+      }
+    ]
+  },
+  {
+    "dataSource": "synthetic_demo",
+    "modelId": "stage2_disease_mobilenetv2",
+    "modelName": "Stage 2: MobileNetV2 + Botanical Pathology Detector (5 Classes)",
+    "taskType": "disease_detection",
+    "trainedAt": "2026-12-08T13:13:21.891Z",
+    "trainSamples": 120,
+    "testSamples": 30,
+    "trainGroups": 60,
+    "testGroups": 15,
+    "groupLeakageCount": 0,
+    "abstentionThreshold": 0.45,
+    "classLabels": [
+      "Healthy",
+      "Leaf Spot & Blight",
+      "Powdery & Sooty Mildew",
+      "Chlorosis & Leaf Curl",
+      "Bacterial Canker & Rust"
+    ],
+    "accuracy": 0.9333333333333333,
+    "macroF1": 0.8992063492063492,
+    "ece": 0.04897322952747342,
+    "abstentionRate": 0.13333333333333333,
+    "selectiveAccuracy": 1,
+    "confusionMatrix": [
+      [
+        15,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        3
+      ]
+    ],
+    "perClass": [
+      {
+        "label": "Healthy",
+        "support": 15,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Leaf Spot & Blight",
+        "support": 5,
+        "precision": 1,
+        "recall": 0.8,
+        "f1Score": 0.888888888888889
+      },
+      {
+        "label": "Powdery & Sooty Mildew",
+        "support": 3,
+        "precision": 0.75,
+        "recall": 1,
+        "f1Score": 0.8571428571428571
+      },
+      {
+        "label": "Chlorosis & Leaf Curl",
+        "support": 3,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Bacterial Canker & Rust",
+        "support": 4,
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1Score": 0.75
+      }
+    ],
+    "byLightingGroup": [
+      {
+        "lightingGroup": "daylight_outdoor",
+        "count": 22,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "warm_indoor",
+        "count": 4,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "dim_cluttered",
+        "count": 4,
+        "accuracy": 0.5,
+        "abstainedCount": 4
+      }
+    ],
+    "trainingHistory": [
+      {
+        "epoch": 1,
+        "loss": 1.4076979160308838,
+        "accuracy": 0.4416666328907013,
+        "valLoss": 0.9904965758323669,
+        "valAccuracy": 0.4999999701976776
+      },
+      {
+        "epoch": 2,
+        "loss": 0.9672145247459412,
+        "accuracy": 0.6333333253860474,
+        "valLoss": 0.7209681868553162,
+        "valAccuracy": 0.8333332538604736
+      },
+      {
+        "epoch": 3,
+        "loss": 0.7138637900352478,
+        "accuracy": 0.8583332896232605,
+        "valLoss": 0.52972811460495,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 4,
+        "loss": 0.5408754944801331,
+        "accuracy": 0.9166666269302368,
+        "valLoss": 0.38491398096084595,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 5,
+        "loss": 0.42392855882644653,
+        "accuracy": 0.966666579246521,
+        "valLoss": 0.2945421040058136,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 6,
+        "loss": 0.32586032152175903,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.2299564927816391,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 7,
+        "loss": 0.2879393994808197,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.19052675366401672,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 8,
+        "loss": 0.26666197180747986,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.16014470160007477,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 9,
+        "loss": 0.21711406111717224,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.15526284277439117,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 10,
+        "loss": 0.20115967094898224,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.13351979851722717,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 11,
+        "loss": 0.19251005351543427,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.12127220630645752,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 12,
+        "loss": 0.17475613951683044,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.11990700662136078,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 13,
+        "loss": 0.15850524604320526,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.11304368823766708,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 14,
+        "loss": 0.14846128225326538,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10777323693037033,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 15,
+        "loss": 0.14272266626358032,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10616785287857056,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 16,
+        "loss": 0.14047987759113312,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10316719114780426,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 17,
+        "loss": 0.13093942403793335,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.11847496032714844,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 18,
+        "loss": 0.13108350336551666,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10420822352170944,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 19,
+        "loss": 0.11746962368488312,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10522802174091339,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 20,
+        "loss": 0.120741106569767,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10885131359100342,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 21,
+        "loss": 0.1097436249256134,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.1122894212603569,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 22,
+        "loss": 0.1143057718873024,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09640812128782272,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 23,
+        "loss": 0.10322672128677368,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09892545640468597,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 24,
+        "loss": 0.10650654137134552,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.1072075292468071,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 25,
+        "loss": 0.09893570840358734,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10670618712902069,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 26,
+        "loss": 0.09942246228456497,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09366802126169205,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 27,
+        "loss": 0.10601919889450073,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10103048384189606,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 28,
+        "loss": 0.09079277515411377,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09438849240541458,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 29,
+        "loss": 0.09030591696500778,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10357090085744858,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 30,
+        "loss": 0.09464916586875916,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.11044072359800339,
+        "valAccuracy": 0.9333332777023315
+      }
+    ]
+  },
+  {
+    "dataSource": "synthetic_demo",
+    "modelId": "stage1_plant_mobilenetv2",
+    "modelName": "Stage 1: MobileNetV2 Plant Identifier (15 Species)",
+    "taskType": "plant_identification",
+    "trainedAt": "2026-12-08T13:13:21.891Z",
+    "trainSamples": 120,
+    "testSamples": 30,
+    "trainGroups": 60,
+    "testGroups": 15,
+    "groupLeakageCount": 0,
+    "abstentionThreshold": 0.35,
+    "classLabels": [
+      "Mango",
+      "Guava",
+      "Hibiscus",
+      "Rose",
+      "Almond",
+      "Pomegranate",
+      "Jackfruit",
+      "Neem",
+      "Jasmine",
+      "Indian Gooseberry (Amla)",
+      "Tomato",
+      "Chilli",
+      "Brinjal",
+      "Banana",
+      "Curry Leaves"
+    ],
+    "accuracy": 0.9333333333333333,
+    "macroF1": 0.9288888888888889,
+    "ece": 0.28431519485847356,
+    "abstentionRate": 0.1,
+    "selectiveAccuracy": 0.9259259259259259,
+    "confusionMatrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "perClass": [
+      {
+        "label": "Mango",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Guava",
+        "support": 2,
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1Score": 0.8
+      },
+      {
+        "label": "Hibiscus",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Rose",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Almond",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Pomegranate",
+        "support": 2,
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1Score": 0.8
+      },
+      {
+        "label": "Jackfruit",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Neem",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Jasmine",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Indian Gooseberry (Amla)",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Tomato",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Chilli",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Brinjal",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Banana",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Curry Leaves",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      }
+    ],
+    "byLightingGroup": [
+      {
+        "lightingGroup": "daylight_outdoor",
+        "count": 22,
+        "accuracy": 1,
+        "abstainedCount": 3
+      },
+      {
+        "lightingGroup": "warm_indoor",
+        "count": 4,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "dim_cluttered",
+        "count": 4,
+        "accuracy": 0.5,
+        "abstainedCount": 0
+      }
+    ],
+    "trainingHistory": [
+      {
+        "epoch": 1,
+        "loss": 2.710094451904297,
+        "accuracy": 0.1249999925494194,
+        "valLoss": 2.378488540649414,
+        "valAccuracy": 0.46666666865348816
+      },
+      {
+        "epoch": 2,
+        "loss": 2.183021306991577,
+        "accuracy": 0.7416666150093079,
+        "valLoss": 2.0125720500946045,
+        "valAccuracy": 0.6333333253860474
+      },
+      {
+        "epoch": 3,
+        "loss": 1.7518473863601685,
+        "accuracy": 0.8166666030883789,
+        "valLoss": 1.6244723796844482,
+        "valAccuracy": 0.6999999284744263
+      },
+      {
+        "epoch": 4,
+        "loss": 1.3320953845977783,
+        "accuracy": 0.9083333015441895,
+        "valLoss": 1.2836023569107056,
+        "valAccuracy": 0.8333332538604736
+      },
+      {
+        "epoch": 5,
+        "loss": 1.0189577341079712,
+        "accuracy": 0.966666579246521,
+        "valLoss": 1.0460807085037231,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 6,
+        "loss": 0.8333835005760193,
+        "accuracy": 0.9583332538604736,
+        "valLoss": 0.8981140851974487,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 7,
+        "loss": 0.6938663721084595,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.832894504070282,
+        "valAccuracy": 0.8333332538604736
+      },
+      {
+        "epoch": 8,
+        "loss": 0.6337743997573853,
+        "accuracy": 0.966666579246521,
+        "valLoss": 0.7246021032333374,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 9,
+        "loss": 0.568973183631897,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.6681220531463623,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 10,
+        "loss": 0.49064821004867554,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6571163535118103,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 11,
+        "loss": 0.47010985016822815,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.6396250128746033,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 12,
+        "loss": 0.4358956813812256,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6207485198974609,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 13,
+        "loss": 0.42591536045074463,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6027562022209167,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 14,
+        "loss": 0.3912684917449951,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5966498851776123,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 15,
+        "loss": 0.37794873118400574,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5977450609207153,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 16,
+        "loss": 0.3713337481021881,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6064770817756653,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 17,
+        "loss": 0.3450465202331543,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5595449805259705,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 18,
+        "loss": 0.3481285870075226,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5598081946372986,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 19,
+        "loss": 0.3206896483898163,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5456677675247192,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 20,
+        "loss": 0.31603938341140747,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5430342555046082,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 21,
+        "loss": 0.3070008456707001,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5657600164413452,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 22,
+        "loss": 0.30162522196769714,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5441641807556152,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 23,
+        "loss": 0.2843624949455261,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.536009669303894,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 24,
+        "loss": 0.28179118037223816,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5457624793052673,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 25,
+        "loss": 0.2695741355419159,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5454815626144409,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 26,
+        "loss": 0.27232950925827026,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5241100192070007,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 27,
+        "loss": 0.2599436640739441,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5163914561271667,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 28,
+        "loss": 0.260373055934906,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5395114421844482,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 29,
+        "loss": 0.24682575464248657,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5277242064476013,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 30,
+        "loss": 0.2555485665798187,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5099917054176331,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 31,
+        "loss": 0.2399967908859253,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.509279191493988,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 32,
+        "loss": 0.23656751215457916,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5098205208778381,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 33,
+        "loss": 0.23395507037639618,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5230494141578674,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 34,
+        "loss": 0.2270629107952118,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.48457372188568115,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 35,
+        "loss": 0.22915804386138916,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5249555110931396,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 36,
+        "loss": 0.2283324897289276,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5079940557479858,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 37,
+        "loss": 0.2164587378501892,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5057772397994995,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 38,
+        "loss": 0.20962825417518616,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.47368764877319336,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 39,
+        "loss": 0.20831915736198425,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5236843228340149,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 40,
+        "loss": 0.20813407003879547,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5047608613967896,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 41,
+        "loss": 0.2048225700855255,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.47039976716041565,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 42,
+        "loss": 0.20721296966075897,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5118140578269958,
+        "valAccuracy": 0.9333332777023315
+      }
+    ]
+  },
+  {
+    "dataSource": "synthetic_demo",
+    "modelId": "stage2_disease_mobilenetv2",
+    "modelName": "Stage 2: MobileNetV2 + Botanical Pathology Detector (5 Classes)",
+    "taskType": "disease_detection",
+    "trainedAt": "2026-12-08T12:44:17.309Z",
+    "trainSamples": 120,
+    "testSamples": 30,
+    "trainGroups": 60,
+    "testGroups": 15,
+    "groupLeakageCount": 0,
+    "abstentionThreshold": 0.45,
+    "classLabels": [
+      "Healthy",
+      "Leaf Spot & Blight",
+      "Powdery & Sooty Mildew",
+      "Chlorosis & Leaf Curl",
+      "Bacterial Canker & Rust"
+    ],
+    "accuracy": 0.9666666666666667,
+    "macroF1": 0.9428571428571428,
+    "ece": 0.033293457825978576,
+    "abstentionRate": 0.13333333333333333,
+    "selectiveAccuracy": 1,
+    "confusionMatrix": [
+      [
+        15,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        3
+      ]
+    ],
+    "perClass": [
+      {
+        "label": "Healthy",
+        "support": 15,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Leaf Spot & Blight",
+        "support": 5,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Powdery & Sooty Mildew",
+        "support": 3,
+        "precision": 0.75,
+        "recall": 1,
+        "f1Score": 0.8571428571428571
+      },
+      {
+        "label": "Chlorosis & Leaf Curl",
+        "support": 3,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Bacterial Canker & Rust",
+        "support": 4,
+        "precision": 1,
+        "recall": 0.75,
+        "f1Score": 0.8571428571428571
+      }
+    ],
+    "byLightingGroup": [
+      {
+        "lightingGroup": "daylight_outdoor",
+        "count": 22,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "warm_indoor",
+        "count": 4,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "dim_cluttered",
+        "count": 4,
+        "accuracy": 0.75,
+        "abstainedCount": 4
+      }
+    ],
+    "trainingHistory": [
+      {
+        "epoch": 1,
+        "loss": 1.4615477323532104,
+        "accuracy": 0.43333330750465393,
+        "valLoss": 1.0366889238357544,
+        "valAccuracy": 0.4999999701976776
+      },
+      {
+        "epoch": 2,
+        "loss": 1.013789415359497,
+        "accuracy": 0.5916666388511658,
+        "valLoss": 0.7473010420799255,
+        "valAccuracy": 0.6666666269302368
+      },
+      {
+        "epoch": 3,
+        "loss": 0.7363328337669373,
+        "accuracy": 0.7749999761581421,
+        "valLoss": 0.552828848361969,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 4,
+        "loss": 0.5731449127197266,
+        "accuracy": 0.9499999284744263,
+        "valLoss": 0.4024844467639923,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 5,
+        "loss": 0.4452302157878876,
+        "accuracy": 0.966666579246521,
+        "valLoss": 0.3000665307044983,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 6,
+        "loss": 0.34669169783592224,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.23741988837718964,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 7,
+        "loss": 0.30830782651901245,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.19796888530254364,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 8,
+        "loss": 0.2570601999759674,
+        "accuracy": 0.9833332896232605,
+        "valLoss": 0.16781221330165863,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 9,
+        "loss": 0.23555207252502441,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.16078287363052368,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 10,
+        "loss": 0.20764963328838348,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.13595259189605713,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 11,
+        "loss": 0.19801688194274902,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.12552987039089203,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 12,
+        "loss": 0.18122908473014832,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.13068927824497223,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 13,
+        "loss": 0.16825401782989502,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.11502721160650253,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 14,
+        "loss": 0.1621861457824707,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.1147003322839737,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 15,
+        "loss": 0.159022718667984,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.1161360964179039,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 16,
+        "loss": 0.14671814441680908,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.11478350311517715,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 17,
+        "loss": 0.13427701592445374,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10934175550937653,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 18,
+        "loss": 0.1319836974143982,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09536930173635483,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 19,
+        "loss": 0.12407130002975464,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09064971655607224,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 20,
+        "loss": 0.12191827595233917,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.106563039124012,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 21,
+        "loss": 0.11459044367074966,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.0982242226600647,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 22,
+        "loss": 0.11677762120962143,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09947925806045532,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 23,
+        "loss": 0.10903578996658325,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09850965440273285,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 24,
+        "loss": 0.10250938683748245,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09854479879140854,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 25,
+        "loss": 0.097642682492733,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09284096956253052,
+        "valAccuracy": 1
+      },
+      {
+        "epoch": 26,
+        "loss": 0.09964489191770554,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.0930047482252121,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 27,
+        "loss": 0.09598582983016968,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.08829981833696365,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 28,
+        "loss": 0.09837992489337921,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.09217292070388794,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 29,
+        "loss": 0.09363771229982376,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.10403623431921005,
+        "valAccuracy": 0.966666579246521
+      },
+      {
+        "epoch": 30,
+        "loss": 0.09017377346754074,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.08934032171964645,
+        "valAccuracy": 0.966666579246521
+      }
+    ]
+  },
+  {
+    "dataSource": "synthetic_demo",
+    "modelId": "stage1_plant_mobilenetv2",
+    "modelName": "Stage 1: MobileNetV2 Plant Identifier (15 Species)",
+    "taskType": "plant_identification",
+    "trainedAt": "2026-12-08T12:44:17.309Z",
+    "trainSamples": 120,
+    "testSamples": 30,
+    "trainGroups": 60,
+    "testGroups": 15,
+    "groupLeakageCount": 0,
+    "abstentionThreshold": 0.35,
+    "classLabels": [
+      "Mango",
+      "Guava",
+      "Hibiscus",
+      "Rose",
+      "Almond",
+      "Pomegranate",
+      "Jackfruit",
+      "Neem",
+      "Jasmine",
+      "Indian Gooseberry (Amla)",
+      "Tomato",
+      "Chilli",
+      "Brinjal",
+      "Banana",
+      "Curry Leaves"
+    ],
+    "accuracy": 0.8666666666666667,
+    "macroF1": 0.8622222222222221,
+    "ece": 0.20691982196603192,
+    "abstentionRate": 0.06666666666666667,
+    "selectiveAccuracy": 0.8928571428571429,
+    "confusionMatrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "perClass": [
+      {
+        "label": "Mango",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Guava",
+        "support": 2,
+        "precision": 0.5,
+        "recall": 1,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Hibiscus",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Rose",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Almond",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Pomegranate",
+        "support": 2,
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1Score": 0.8
+      },
+      {
+        "label": "Jackfruit",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Neem",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Jasmine",
+        "support": 2,
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1Score": 0.8
+      },
+      {
+        "label": "Indian Gooseberry (Amla)",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Tomato",
+        "support": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "f1Score": 0.6666666666666666
+      },
+      {
+        "label": "Chilli",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Brinjal",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Banana",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "label": "Curry Leaves",
+        "support": 2,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      }
+    ],
+    "byLightingGroup": [
+      {
+        "lightingGroup": "daylight_outdoor",
+        "count": 22,
+        "accuracy": 0.9090909090909091,
+        "abstainedCount": 2
+      },
+      {
+        "lightingGroup": "warm_indoor",
+        "count": 4,
+        "accuracy": 1,
+        "abstainedCount": 0
+      },
+      {
+        "lightingGroup": "dim_cluttered",
+        "count": 4,
+        "accuracy": 0.5,
+        "abstainedCount": 0
+      }
+    ],
+    "trainingHistory": [
+      {
+        "epoch": 1,
+        "loss": 2.692448616027832,
+        "accuracy": 0.14166665077209473,
+        "valLoss": 2.3982932567596436,
+        "valAccuracy": 0.3999999761581421
+      },
+      {
+        "epoch": 2,
+        "loss": 2.2332324981689453,
+        "accuracy": 0.6749999523162842,
+        "valLoss": 2.042184352874756,
+        "valAccuracy": 0.6666666269302368
+      },
+      {
+        "epoch": 3,
+        "loss": 1.7796499729156494,
+        "accuracy": 0.8583332896232605,
+        "valLoss": 1.6641724109649658,
+        "valAccuracy": 0.6999999284744263
+      },
+      {
+        "epoch": 4,
+        "loss": 1.3676457405090332,
+        "accuracy": 0.89166659116745,
+        "valLoss": 1.3221919536590576,
+        "valAccuracy": 0.7999999523162842
+      },
+      {
+        "epoch": 5,
+        "loss": 1.0502504110336304,
+        "accuracy": 0.9499999284744263,
+        "valLoss": 1.088219165802002,
+        "valAccuracy": 0.8333332538604736
+      },
+      {
+        "epoch": 6,
+        "loss": 0.8341808319091797,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.9108029007911682,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 7,
+        "loss": 0.7141180038452148,
+        "accuracy": 0.9499999284744263,
+        "valLoss": 0.8162060379981995,
+        "valAccuracy": 0.7999999523162842
+      },
+      {
+        "epoch": 8,
+        "loss": 0.6365286707878113,
+        "accuracy": 0.9583332538604736,
+        "valLoss": 0.7654948234558105,
+        "valAccuracy": 0.8333332538604736
+      },
+      {
+        "epoch": 9,
+        "loss": 0.5669273138046265,
+        "accuracy": 0.9749999642372131,
+        "valLoss": 0.6828274726867676,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 10,
+        "loss": 0.49738970398902893,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6661596298217773,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 11,
+        "loss": 0.4822315573692322,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6520761847496033,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 12,
+        "loss": 0.45298221707344055,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6443008184432983,
+        "valAccuracy": 0.8333332538604736
+      },
+      {
+        "epoch": 13,
+        "loss": 0.4297526180744171,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6262366771697998,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 14,
+        "loss": 0.4004209339618683,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5989320278167725,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 15,
+        "loss": 0.3852810263633728,
+        "accuracy": 0.9916666150093079,
+        "valLoss": 0.6025190353393555,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 16,
+        "loss": 0.3717735707759857,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6192015409469604,
+        "valAccuracy": 0.8666666150093079
+      },
+      {
+        "epoch": 17,
+        "loss": 0.34800732135772705,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.6042924523353577,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 18,
+        "loss": 0.3417113423347473,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5835082530975342,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 19,
+        "loss": 0.3313669264316559,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5927833318710327,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 20,
+        "loss": 0.33113354444503784,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5882280468940735,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 21,
+        "loss": 0.3207627832889557,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5747115015983582,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 22,
+        "loss": 0.29733800888061523,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5595126152038574,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 23,
+        "loss": 0.2967516779899597,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5626813173294067,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 24,
+        "loss": 0.2803928554058075,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5674881339073181,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 25,
+        "loss": 0.28576967120170593,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5472967624664307,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 26,
+        "loss": 0.28204256296157837,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5462983250617981,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 27,
+        "loss": 0.2715054750442505,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5372475385665894,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 28,
+        "loss": 0.2609342634677887,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5775418281555176,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 29,
+        "loss": 0.2665793001651764,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5587727427482605,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 30,
+        "loss": 0.25012147426605225,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.54530268907547,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 31,
+        "loss": 0.2456211894750595,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.541692852973938,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 32,
+        "loss": 0.2409680336713791,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5379740595817566,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 33,
+        "loss": 0.23154759407043457,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5090257525444031,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 34,
+        "loss": 0.23290225863456726,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5260807871818542,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 35,
+        "loss": 0.22983203828334808,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5488778948783875,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 36,
+        "loss": 0.2282201498746872,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5345585942268372,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 37,
+        "loss": 0.22261305153369904,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5496938824653625,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 38,
+        "loss": 0.22195293009281158,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5196508765220642,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 39,
+        "loss": 0.21762800216674805,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5460613369941711,
+        "valAccuracy": 0.8999999761581421
+      },
+      {
+        "epoch": 40,
+        "loss": 0.21303966641426086,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5191890597343445,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 41,
+        "loss": 0.22290672361850739,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5221596956253052,
+        "valAccuracy": 0.9333332777023315
+      },
+      {
+        "epoch": 42,
+        "loss": 0.21159319579601288,
+        "accuracy": 0.9999999403953552,
+        "valLoss": 0.5590155124664307,
+        "valAccuracy": 0.8666666150093079
+      }
+    ]
+  }
+]

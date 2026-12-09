@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+.aistudio/
+public/assets/aistudio/Mini_Project_1_af204cb4.pdf
+*.log
+.env*
+!.env.example
+data/real/
+data/scans.json
+data/embeddings_cache.json

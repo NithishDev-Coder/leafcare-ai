@@ -1,0 +1,6 @@
+{
+  "name": "LeafCare AI — Smart Leaf Disease Detection System",
+  "description": "An agricultural machine learning dashboard for Indian plant leaf disease detection, domain-shift evaluation, and plant pathology guidance.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
